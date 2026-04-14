@@ -1,0 +1,28 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Model weights (large files)
+*.pth
+*.pt
+*.safetensors
+*.pkl
+
+# EEG data (large)
+*.eeg
+*.vhdr
+*.vmrk
+
+# Generated images
+neuroforge_output_*.png
+
+# IDE
+.vscode/
+.idea/
